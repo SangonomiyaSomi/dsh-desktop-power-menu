@@ -1,6 +1,6 @@
 {
   "name": "dsh-desktop-power-menu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "DSH 桌面端左下角电源菜单：刷新界面、关闭 DSH、重启 DSH。 · A compact desktop power menu for DeepSeek Harness, placed below the account row in the lower-left sidebar.",

@@ -14,7 +14,15 @@
 
 ## 安装
 
-在 DSH 的插件管理中安装 GitHub 仓库（也可先把仓库克隆到本地，再安装本地目录）：
+在 DSH 的插件管理中搜索并安装 npm 包 `dsh-desktop-power-menu`，或使用命令行：
+
+```powershell
+dsh plugin --profile <你的 profile> add dsh-desktop-power-menu
+```
+
+npm 包页面：https://www.npmjs.com/package/dsh-desktop-power-menu
+
+也可以在 DSH 的插件管理中安装 GitHub 仓库，或先把仓库克隆到本地再安装本地目录：
 
 ```text
 https://github.com/SangonomiyaSomi/dsh-desktop-power-menu
