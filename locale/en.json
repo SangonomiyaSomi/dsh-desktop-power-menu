@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Power menu",
+    "description": "Adds a power entry below the account row in the lower-left sidebar of DSH Desktop to refresh the interface, close DSH, or restart DSH."
+  }
+}
