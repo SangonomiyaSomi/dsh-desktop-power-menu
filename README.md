@@ -16,24 +16,20 @@
 
 ## 安装
 
-### 安装
-
 - 在 DSH 中：打开插件页 → 点击`添加插件` → 键入 `dsh-desktop-power-menu` → 点击"安装"。
 - 在 PowerShell 安装
-```sh
+```powershell
 dsh plugin --profile desktop add dsh-desktop-power-munu
 ```
-
-npm 包页面：https://www.npmjs.com/package/dsh-desktop-power-menu
-
-安装后插件会作为 profile bundle 生效，无需手工修改 profile 的 `package.json` 或 `cordis.yml`。插件首页图标见 `icon.svg`，包名即插件 ID：`dsh-desktop-power-menu`。
+- npm 包页面：https://www.npmjs.com/package/dsh-desktop-power-menu
+- 安装后插件会作为 profile bundle 生效，无需手工修改 profile 的 `package.json` 或 `cordis.yml`。插件首页图标见 `icon.svg`，包名即插件 ID：`dsh-desktop-power-menu`。
 
 ## 使用
 
-1. 打开 DSH 桌面端，在左侧栏最下方找到账号行。
-2. 账号行下方的「电源菜单」按钮会向上展开菜单。
-3. 选择「刷新页面」「关闭 DSH」或「重启 DSH」。
-4. 如果当前有正在运行的会话、排队消息或后台任务，菜单会先弹出确认框并列出可能被中断的任务；确认后才会执行。
+- 打开 DSH 桌面端，在左侧栏最下方找到账号行。
+- 账号行下方的「电源菜单」按钮会向上展开菜单。
+- 选择「刷新页面」「关闭 DSH」或「重启 DSH」。
+- 如果当前有正在运行的会话、排队消息或后台任务，菜单会先弹出确认框并列出可能被中断的任务；确认后才会执行。
 
 ## 工作方式
 
@@ -76,7 +72,7 @@ node lib/helper.cjs --querytest <PID>
 
 ## 已知限制
 
-- 仅支持 Windows。
+- 仅支持 DeepSeek Harness 的桌面版。
 - 「刷新页面」只重新加载渲染器页面，不重启 Host；运行中的会话和后台任务仍由 Host 继续执行，但界面在重新加载期间会短暂断开连接。
 - 关闭/重启若在会话生成过程中确认，会中断当前任务；客户端会在执行前列出活跃任务。
 - 若 DSH 处于系统关机/会话结束流程，helper 会复用同一套窗口消息路径；插件不负责恢复未保存的任务状态。
