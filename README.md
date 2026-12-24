@@ -11,7 +11,7 @@
 ## 环境要求
 
 - Windows 10/11（关闭/重启使用 Windows 窗口消息与进程管理）。
-- DSH Desktop `0.3.0-rc.1` 及以上，`0.4.0` 以下。
+- DSH Desktop `0.3.0-rc.1` 及以上；已在 `0.4.0-alpha.1` 上验证。
 - 仅桌面端 Host 支持关闭/重启；通过 `dsh web` 或普通浏览器访问时，刷新仍可用，关闭/重启会返回 409 并说明原因。
 
 ## 安装
@@ -19,7 +19,7 @@
 - 在 DSH 中：打开插件页 → 点击`添加插件` → 键入 `dsh-desktop-power-menu` → 点击"安装"。
 - 在 PowerShell 安装
 ```powershell
-dsh plugin --profile desktop add dsh-desktop-power-munu
+dsh plugin --profile desktop add dsh-desktop-power-menu
 ```
 - npm 包页面：https://www.npmjs.com/package/dsh-desktop-power-menu
 - 安装后插件会作为 profile bundle 生效，无需手工修改 profile 的 `package.json` 或 `cordis.yml`。插件首页图标见 `icon.svg`，包名即插件 ID：`dsh-desktop-power-menu`。
