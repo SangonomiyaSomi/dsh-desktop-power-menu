@@ -1,5 +1,8 @@
 # dsh-desktop-power-menu
 
+[![npm](https://img.shields.io/npm/v/dsh-desktop-power-menu.svg)](https://www.npmjs.com/package/dsh-desktop-power-menu)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 适用于 DeepSeek Harness Desktop 的电源菜单插件。入口位于侧边栏左下角、账号名下方，提供：
 
 - **刷新页面**：重新加载 DSH 界面（仅刷新窗口页面，不会重启进程）。
@@ -11,7 +14,7 @@
 ## 环境要求
 
 - Windows 10/11（关闭/重启使用 Windows 窗口消息与进程管理）。
-- DSH Desktop `0.3.0-rc.1` 及以上；已在 `0.4.0-alpha.1` 上验证。
+- DeepSeek Harness Desktop `0.3.0-rc.1` 及以上。
 - 仅桌面端 Host 支持关闭/重启；通过 `dsh web` 或普通浏览器访问时，刷新仍可用，关闭/重启会返回 409 并说明原因。
 
 ## 安装
@@ -26,7 +29,7 @@ dsh plugin --profile desktop add dsh-desktop-power-menu
 
 ## 使用
 
-- 打开 DSH 桌面端，在左侧栏最下方找到账号行。
+- 打开 DSH Desktop，在左侧栏最下方找到账号行。
 - 账号行下方的「电源菜单」按钮会向上展开菜单。
 - 选择「刷新页面」「关闭 DSH」或「重启 DSH」。
 - 如果当前有正在运行的会话、排队消息或后台任务，菜单会先弹出确认框并列出可能被中断的任务；确认后才会执行。
